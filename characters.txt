@@ -57,13 +57,13 @@ Robin Nico|ONE PIECE|https://s4.anilist.co/file/anilistcdn/character/large/b61-y
 Kusuo Saiki|Assassination Classroom Second Season|https://s4.anilist.co/file/anilistcdn/character/large/b90107-ZULW5HlPX1uU.png
 Asuka Langley Souryuu|Neon Genesis Evangelion|https://s4.anilist.co/file/anilistcdn/character/large/b94-d631a3Z2KPvd.png
 Ichigo Kurosaki|Bleach|https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png
-Aki Hayakawa|Chainsaw Man|https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png
 Hitagi Senjougahara|Bakemonogatari|https://s4.anilist.co/file/anilistcdn/character/large/b22037-sY7GWSKYr2Nl.jpg
+Aki Hayakawa|Chainsaw Man|https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png
 Zero Two|DARLING in the FRANXX|https://s4.anilist.co/file/anilistcdn/character/large/b124381-2gAVq76HPfL2.png
 Izumi Miyamura|Horimiya|https://s4.anilist.co/file/anilistcdn/character/large/b66173-g8eU1LGWPB8O.png
 Inosuke Hashibira|Demon Slayer: Kimetsu no Yaiba|https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg
-Shouyou Hinata|HAIKYU!!|https://s4.anilist.co/file/anilistcdn/character/large/b64769-WoWlCMLLgJ14.png
 Roy Mustang|Fullmetal Alchemist: Brotherhood|https://s4.anilist.co/file/anilistcdn/character/large/b68-moBLY2WO2am3.png
+Shouyou Hinata|HAIKYU!!|https://s4.anilist.co/file/anilistcdn/character/large/b64769-WoWlCMLLgJ14.png
 Nezuko Kamado|Demon Slayer: Kimetsu no Yaiba|https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png
 Yuu Ishigami|Kaguya-sama: Love is War|https://s4.anilist.co/file/anilistcdn/character/large/b121102-tiQFxnSEIAwm.png
 Yor Forger|SPY x FAMILY|https://s4.anilist.co/file/anilistcdn/character/large/b138102-ZOAu9jI2d5ke.png
@@ -94,16 +94,16 @@ Artoria Pendragon|Fate/Zero|https://s4.anilist.co/file/anilistcdn/character/larg
 Sukuna|JUJUTSU KAISEN|https://s4.anilist.co/file/anilistcdn/character/large/b133701-rCQuDpHr3UZL.png
 Kana Arima|OSHI NO KO|https://s4.anilist.co/file/anilistcdn/character/large/b188783-77orwP7vNuNg.png
 Kyouko Hori|Horimiya|https://s4.anilist.co/file/anilistcdn/character/large/b66171-o2vk3689wWFK.png
-Rei Ayanami|Neon Genesis Evangelion|https://s4.anilist.co/file/anilistcdn/character/large/86-cA1zL7fyls8E.jpg
 Yuuta Okkotsu|JUJUTSU KAISEN|https://s4.anilist.co/file/anilistcdn/character/large/b129571-GHJk7gviHOOw.jpg
+Rei Ayanami|Neon Genesis Evangelion|https://s4.anilist.co/file/anilistcdn/character/large/86-cA1zL7fyls8E.jpg
 Shouko Nishimiya|A Silent Voice|https://s4.anilist.co/file/anilistcdn/character/large/b80243-RzxE51iUU5eq.png
 Roxy Migurdia|Mushoku Tensei: Jobless Reincarnation|https://s4.anilist.co/file/anilistcdn/character/large/b88350-QU1iwgZ887U8.png
 Miku Nakano|The Quintessential Quintuplets|https://s4.anilist.co/file/anilistcdn/character/large/b126373-CWeyXb822uDN.png
 Kyoujurou Rengoku|Demon Slayer: Kimetsu no Yaiba|https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png
 Shinji Ikari|Neon Genesis Evangelion|https://s4.anilist.co/file/anilistcdn/character/large/b89-ZtZhXkh1rITn.png
 Johan Liebert|Monster|https://s4.anilist.co/file/anilistcdn/character/large/b719-y984mDWyGf5n.jpg
-Misato Katsuragi|Neon Genesis Evangelion|https://s4.anilist.co/file/anilistcdn/character/large/b1259-afTQkZ5SVMOn.png
 C.C.|Code Geass: Lelouch of the Rebellion|https://s4.anilist.co/file/anilistcdn/character/large/b1111-UhmlFtRFrnWa.png
+Misato Katsuragi|Neon Genesis Evangelion|https://s4.anilist.co/file/anilistcdn/character/large/b1259-afTQkZ5SVMOn.png
 Yami Sukehiro|Black Clover|https://s4.anilist.co/file/anilistcdn/character/large/b124440-Lpdo6y8cljV6.png
 Shouya Ishida|A Silent Voice|https://s4.anilist.co/file/anilistcdn/character/large/b80491-NK6pxb6oH61P.png
 Ai Hayasaka|Kaguya-sama: Love is War|https://s4.anilist.co/file/anilistcdn/character/large/b121104-7TYRl3EEsDYU.png
@@ -125,9 +125,9 @@ Ray|The Promised Neverland|https://s4.anilist.co/file/anilistcdn/character/large
 Gokuu Son|Dragon Ball Z|https://s4.anilist.co/file/anilistcdn/character/large/246-wsRRr6z1kii8.png
 Kenma Kozume|HAIKYU!!|https://s4.anilist.co/file/anilistcdn/character/large/b71267-q44J2MXMinXD.jpg
 Musashi Miyamoto||https://s4.anilist.co/file/anilistcdn/character/large/b6194-HOyr8E7FCFHJ.png
-Kurena Kukumila|86 EIGHTY-SIX|https://s4.anilist.co/file/anilistcdn/character/large/b174873-FNf08aPYTVXY.jpg
 Yukino Yukinoshita|My Teen Romantic Comedy SNAFU|https://s4.anilist.co/file/anilistcdn/character/large/b67067-gqhgjlni0Bcf.png
 Toge Inumaki|JUJUTSU KAISEN|https://s4.anilist.co/file/anilistcdn/character/large/b157115-kdhRYQdVhH95.png
+Kurena Kukumila|86 EIGHTY-SIX|https://s4.anilist.co/file/anilistcdn/character/large/b174873-FNf08aPYTVXY.jpg
 Koro-sensei|Assassination Classroom|https://s4.anilist.co/file/anilistcdn/character/large/b65643-jimrOw0RGtoB.png
 Chrollo Lucilfer|Hunter x Hunter (2011)|https://s4.anilist.co/file/anilistcdn/character/large/b58-USOmsz3nursi.jpg
 Mami Nanami|Rent-a-Girlfriend|https://s4.anilist.co/file/anilistcdn/character/large/b154224-7dJ09BKEnG3v.png
@@ -138,8 +138,8 @@ Ash Lynx|BANANA FISH|https://s4.anilist.co/file/anilistcdn/character/large/b1358
 Kazuma Satou|KONOSUBA -God's blessing on this wonderful world!|https://s4.anilist.co/file/anilistcdn/character/large/b89364-7Th8Tv1XKJtt.png
 Meruem|Hunter x Hunter (2011)|https://s4.anilist.co/file/anilistcdn/character/large/b23277-EYmIxzL64Mji.png
 Kamina|Gurren Lagann|https://s4.anilist.co/file/anilistcdn/character/large/b2075-sWb5Xz76JWdX.png
-Kaori Miyazono|Your lie in April|https://s4.anilist.co/file/anilistcdn/character/large/b69411-lxM0FRvWHqlv.png
 Shinobu Kochou|Demon Slayer: Kimetsu no Yaiba|https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png
+Kaori Miyazono|Your lie in April|https://s4.anilist.co/file/anilistcdn/character/large/b69411-lxM0FRvWHqlv.png
 Tooru Oikawa|HAIKYU!!|https://s4.anilist.co/file/anilistcdn/character/large/b71611-cUZwVfzeNXD9.png
 Lucy|Cyberpunk: Edgerunners|https://s4.anilist.co/file/anilistcdn/character/large/b284157-cqYawN7XCNJx.jpg
 Miyuki Shirogane|Kaguya-sama: Love is War|https://s4.anilist.co/file/anilistcdn/character/large/b121101-Q8HzKP15At2d.png
@@ -162,8 +162,8 @@ Kisuke Urahara|Bleach|https://s4.anilist.co/file/anilistcdn/character/large/b210
 Taiga Aisaka|Toradora!|https://s4.anilist.co/file/anilistcdn/character/large/b12064-7PDN3ylIeAZn.png
 Griffith|Berserk|https://s4.anilist.co/file/anilistcdn/character/large/b424-Jfrsf8I7zBps.png
 Touka Kirishima|Tokyo Ghoul|https://s4.anilist.co/file/anilistcdn/character/large/b87277-oUaqrI1iBzu6.png
-Suguru Getou|JUJUTSU KAISEN|https://s4.anilist.co/file/anilistcdn/character/large/b133699-FCnXaISgazAi.png
 Sasha Blouse|Attack on Titan|https://s4.anilist.co/file/anilistcdn/character/large/b45887-QPtJH0KwqthW.jpg
+Suguru Getou|JUJUTSU KAISEN|https://s4.anilist.co/file/anilistcdn/character/large/b133699-FCnXaISgazAi.png
 Simon|Gurren Lagann|https://s4.anilist.co/file/anilistcdn/character/large/b2257-jnalsdnIX1vN.jpg
 Revy|Black Lagoon|https://s4.anilist.co/file/anilistcdn/character/large/b458-tlKqPcuR287U.png
 Aqua|KONOSUBA -God's blessing on this wonderful world!|https://s4.anilist.co/file/anilistcdn/character/large/b89362-ibkc0eoECaW1.png
@@ -189,42 +189,42 @@ Eris Boreas Greyrat|Mushoku Tensei: Jobless Reincarnation|https://s4.anilist.co/
 Alphonse Elric|Fullmetal Alchemist: Brotherhood|https://s4.anilist.co/file/anilistcdn/character/large/b12-tCKu8yK5kFL5.jpg
 Eikichi Onizuka|GTO: Great Teacher Onizuka|https://s4.anilist.co/file/anilistcdn/character/large/b434-Q0K9e4HukawA.png
 Vegeta|Dragon Ball Z|https://s4.anilist.co/file/anilistcdn/character/large/b913-NIFkKazWM8VO.png
-Juuzou Suzuya|Tokyo Ghoul|https://s4.anilist.co/file/anilistcdn/character/large/b88412-sIOJUnIkyFRe.png
 Momo Ayase|DAN DA DAN|https://s4.anilist.co/file/anilistcdn/character/large/b222594-24Jn7qlI5spH.png
+Juuzou Suzuya|Tokyo Ghoul|https://s4.anilist.co/file/anilistcdn/character/large/b88412-sIOJUnIkyFRe.png
 Ranpo Edogawa|Bungo Stray Dogs|https://s4.anilist.co/file/anilistcdn/character/large/b89201-K0X5HNq88Oub.png
 Aoi Toudou|JUJUTSU KAISEN|https://s4.anilist.co/file/anilistcdn/character/large/b137975-6TH7PiLWJaqy.png
 Ryuk|Death Note|https://s4.anilist.co/file/anilistcdn/character/large/b75-IkEpzO21LgFy.jpg
 Houtarou Oreki|Hyouka|https://s4.anilist.co/file/anilistcdn/character/large/b55131-ypodHQCyHbzD.png
-Chisato Nishikigi|Lycoris Recoil|https://s4.anilist.co/file/anilistcdn/character/large/b260329-1Z5n1QgViEBI.png
 Misa Amane|Death Note|https://s4.anilist.co/file/anilistcdn/character/large/b835-CiZa8y2z2gCz.png
+Chisato Nishikigi|Lycoris Recoil|https://s4.anilist.co/file/anilistcdn/character/large/b260329-1Z5n1QgViEBI.png
 Sousuke Aizen|Bleach|https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png
 Yoruichi Shihouin|Bleach|https://s4.anilist.co/file/anilistcdn/character/large/b908-JSYUkJLCw1f0.png
-Erza Scarlet|Fairy Tail|https://s4.anilist.co/file/anilistcdn/character/large/b5189-GR1xdok9SFsN.jpg
 Wolfgang Grimmer|Monster|https://s4.anilist.co/file/anilistcdn/character/large/b3096-qCXXA8G0J8rk.png
+Erza Scarlet|Fairy Tail|https://s4.anilist.co/file/anilistcdn/character/large/b5189-GR1xdok9SFsN.jpg
 Cid Kagenou|The Eminence in Shadow|https://s4.anilist.co/file/anilistcdn/character/large/b136837-3WR22FYet8Hv.jpg
 Holo|Eromanga Sensei|https://s4.anilist.co/file/anilistcdn/character/large/b7373-1BH0gELuZmHD.jpg
 Akame|Akame ga Kill!|https://s4.anilist.co/file/anilistcdn/character/large/b63351-0WmsDENpiscp.png
 Chifuyu Matsuno|Tokyo Revengers|https://s4.anilist.co/file/anilistcdn/character/large/b145344-q4BqRljEBYNc.png
 Ken Ryuuguji|Tokyo Revengers|https://s4.anilist.co/file/anilistcdn/character/large/b145345-zyirrSsKIDCb.png
-Souma Yukihira|Food Wars!|https://s4.anilist.co/file/anilistcdn/character/large/b75216-KDU8333eIcqf.jpg
 Giorno Giovanna|JoJo's Bizarre Adventure: Golden Wind|https://s4.anilist.co/file/anilistcdn/character/large/b10529-AloL8jjZwjsg.png
 Nijika Ijichi|BOCCHI THE ROCK!|https://s4.anilist.co/file/anilistcdn/character/large/b261674-a8tJYvtzqWgC.png
+Souma Yukihira|Food Wars!|https://s4.anilist.co/file/anilistcdn/character/large/b75216-KDU8333eIcqf.jpg
 Rohan Kishibe|JoJo's Bizarre Adventure: Diamond is Unbreakable|https://s4.anilist.co/file/anilistcdn/character/large/b12659-hgT3g7q7oHnU.png
-Toshinori Yagi|My Hero Academia|https://s4.anilist.co/file/anilistcdn/character/large/b89224-K6KEuQAuYKzq.jpg
 Koutarou Bokuto|HAIKYU!! 2nd Season|https://s4.anilist.co/file/anilistcdn/character/large/b88937-2GSqkX9TIzYy.png
+Toshinori Yagi|My Hero Academia|https://s4.anilist.co/file/anilistcdn/character/large/b89224-K6KEuQAuYKzq.jpg
 Nagisa Shiota|Assassination Classroom|https://s4.anilist.co/file/anilistcdn/character/large/b65645-nWH4mBMW5lYw.png
-Kiritsugu Emiya|Fate/Zero|https://s4.anilist.co/file/anilistcdn/character/large/b10010-fNspzan5MzNk.png
 Nazuna Nanakusa|Call of the Night|https://s4.anilist.co/file/anilistcdn/character/large/b168774-zoB9InjmXYq2.png
+Kiritsugu Emiya|Fate/Zero|https://s4.anilist.co/file/anilistcdn/character/large/b10010-fNspzan5MzNk.png
 Hina Chouno|Blue Box|https://s4.anilist.co/file/anilistcdn/character/large/b218648-kXxXy8lPkeGV.png
 Norman|The Promised Neverland|https://s4.anilist.co/file/anilistcdn/character/large/b121700-CRwKIlcBcjbv.jpg
 Faye Valentine|Cowboy Bebop|https://s4.anilist.co/file/anilistcdn/character/large/b2-0Iszg6Izgt4p.png
 Chuuya Nakahara|Bungo Stray Dogs|https://s4.anilist.co/file/anilistcdn/character/large/b89853-06qMPkrGlgP1.png
 Bruno Bucciarati|JoJo's Bizarre Adventure: Golden Wind|https://s4.anilist.co/file/anilistcdn/character/large/b13045-TIpIF82cMkG9.png
 Benimaru Shinmon|Fire Force|https://s4.anilist.co/file/anilistcdn/character/large/b130848-AuuIm6GR8ody.jpg
-Jiraiya|Naruto|https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png
 Usopp|ONE PIECE|https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg
-Raphtalia|The Rising of the Shield Hero|https://s4.anilist.co/file/anilistcdn/character/large/b88889-CWYytVbCOPsV.png
+Jiraiya|Naruto|https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png
 Death the Kid|Soul Eater|https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png
+Raphtalia|The Rising of the Shield Hero|https://s4.anilist.co/file/anilistcdn/character/large/b88889-CWYytVbCOPsV.png
 Tetsurou Kuroo|HAIKYU!!|https://s4.anilist.co/file/anilistcdn/character/large/b71269-pi9vjyxKPFAu.jpg
 Ryou Yamada|BOCCHI THE ROCK!|https://s4.anilist.co/file/anilistcdn/character/large/b264529-BvEusZnJLD2Y.png
 Esdeath|Akame ga Kill!|https://s4.anilist.co/file/anilistcdn/character/large/b65239-2S3t2vSyUew9.png
@@ -232,14 +232,14 @@ Chizuru Ichinose|Rent-a-Girlfriend|https://s4.anilist.co/file/anilistcdn/charact
 Mitsuri Kanroji|Demon Slayer: Kimetsu no Yaiba|https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png
 Akane Kurokawa|OSHI NO KO|https://s4.anilist.co/file/anilistcdn/character/large/b203384-YuSppFDMw2wn.png
 Leorio Paradinight|Hunter x Hunter (2011)|https://s4.anilist.co/file/anilistcdn/character/large/b29-RgzoSeKmDYzl.jpg
-Rei Kiriyama|March comes in like a lion|https://s4.anilist.co/file/anilistcdn/character/large/b21044-K0pEhdOEmAwG.png
-Eijirou Kirishima|My Hero Academia|https://s4.anilist.co/file/anilistcdn/character/large/b89243-R2WJlNuj3aEs.jpg
 Tanya Degurechaff|Saga of Tanya the Evil|https://s4.anilist.co/file/anilistcdn/character/large/b121052-bQZT3nIvaryX.png
+Eijirou Kirishima|My Hero Academia|https://s4.anilist.co/file/anilistcdn/character/large/b89243-R2WJlNuj3aEs.jpg
+Rei Kiriyama|March comes in like a lion|https://s4.anilist.co/file/anilistcdn/character/large/b21044-K0pEhdOEmAwG.png
 Genos|One-Punch Man|https://s4.anilist.co/file/anilistcdn/character/large/b73979-tVi9maPID881.jpg
 Ai Hoshino|OSHI NO KO|https://s4.anilist.co/file/anilistcdn/character/large/b172759-cccVhJ2fQA92.png
-Legoshi|BEASTARS|https://s4.anilist.co/file/anilistcdn/character/large/b125168-cOydxRHEbAYb.png
 Meguru Bachira|BLUE LOCK|https://s4.anilist.co/file/anilistcdn/character/large/b162213-4czykzdxmWG6.png
 Garou|One-Punch Man|https://s4.anilist.co/file/anilistcdn/character/large/b89277-xBGb4B5YISXg.png
+Legoshi|BEASTARS|https://s4.anilist.co/file/anilistcdn/character/large/b125168-cOydxRHEbAYb.png
 Chousou|JUJUTSU KAISEN|https://s4.anilist.co/file/anilistcdn/character/large/b157116-2jYQf3y8NeTZ.png
 Hyakkimaru|Dororo|https://s4.anilist.co/file/anilistcdn/character/large/b14864-MMntDWi2EkyR.png
 Minato Namikaze|Naruto|https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png
@@ -248,15 +248,15 @@ Yui Hirasawa|K-ON!|https://s4.anilist.co/file/anilistcdn/character/large/b19565-
 Jean Kirstein|Attack on Titan|https://s4.anilist.co/file/anilistcdn/character/large/b46498-ritqAj9FW6jX.png
 Alucard|Hellsing Ultimate|https://s4.anilist.co/file/anilistcdn/character/large/n601-CVySkaFQgsPW.jpg
 Deishuu Kaiki|Nisemonogatari|https://s4.anilist.co/file/anilistcdn/character/large/b53641-F3GYG0k2xCBj.png
-Yui Yuigahama|My Teen Romantic Comedy SNAFU|https://s4.anilist.co/file/anilistcdn/character/large/b67069-6B3xnHfJUO0F.png
 Kenpachi Zaraki|Bleach|https://s4.anilist.co/file/anilistcdn/character/large/b909-slhoFBon7oiH.jpg
+Yui Yuigahama|My Teen Romantic Comedy SNAFU|https://s4.anilist.co/file/anilistcdn/character/large/b67069-6B3xnHfJUO0F.png
 Nanachi|Made in Abyss|https://s4.anilist.co/file/anilistcdn/character/large/b122445-5uDu8wMy8Jxi.png
 Mio Akiyama|K-ON!|https://s4.anilist.co/file/anilistcdn/character/large/b19566-XKsMgf370b4m.png
 Kagura|Gintama|https://s4.anilist.co/file/anilistcdn/character/large/b674-w8wCh0A5Qa8R.png
-Aira Shiratori|DAN DA DAN|https://s4.anilist.co/file/anilistcdn/character/large/b245466-rd5I5mchZ3bv.png
 Seishirou Nagi|BLUE LOCK|https://s4.anilist.co/file/anilistcdn/character/large/b162969-WGnGyVQrFi0X.png
-Himiko Toga|My Hero Academia Season 2|https://s4.anilist.co/file/anilistcdn/character/large/b125619-iQxQoGHJvjRJ.png
+Aira Shiratori|DAN DA DAN|https://s4.anilist.co/file/anilistcdn/character/large/b245466-rd5I5mchZ3bv.png
 Stark|Frieren: Beyond Journey’s End|https://s4.anilist.co/file/anilistcdn/character/large/b184313-CQl6GSt4RSny.jpg
+Himiko Toga|My Hero Academia Season 2|https://s4.anilist.co/file/anilistcdn/character/large/b125619-iQxQoGHJvjRJ.png
 Yoichi Isagi|BLUE LOCK|https://s4.anilist.co/file/anilistcdn/character/large/b140856-wVzKSyvU7R5B.png
 Hinata Hyuuga|Naruto|https://s4.anilist.co/file/anilistcdn/character/large/b1555-Q41GLTV3FvYF.png
 Asa Mitaka||https://s4.anilist.co/file/anilistcdn/character/large/b282389-Mr4vAa8Du2Jx.jpg
@@ -273,24 +273,24 @@ Shiro|No Game, No Life|https://s4.anilist.co/file/anilistcdn/character/large/b82
 Shinra Kusakabe|Fire Force|https://s4.anilist.co/file/anilistcdn/character/large/n120462-oSWdz2MhkbDE.png
 Shun Kaidou|The Disastrous Life of Saiki K.|https://s4.anilist.co/file/anilistcdn/character/large/b90112-KVRcvbKBKLxY.png
 Aquamarine Hoshino|OSHI NO KO|https://s4.anilist.co/file/anilistcdn/character/large/b183885-HOmw8CqcJdv3.jpg
-Vanitas|The Case Study of Vanitas|https://s4.anilist.co/file/anilistcdn/character/large/b89590-K3RdKR4VnYM4.png
 David Martinez|Cyberpunk: Edgerunners|https://s4.anilist.co/file/anilistcdn/character/large/b284158-z1uGKC3IYVa1.png
+Vanitas|The Case Study of Vanitas|https://s4.anilist.co/file/anilistcdn/character/large/b89590-K3RdKR4VnYM4.png
 Shirley Fenette|Code Geass: Lelouch of the Rebellion|https://s4.anilist.co/file/anilistcdn/character/large/b1120-hjOjinw5j4FE.png
 Rin Okumura|Blue Exorcist|https://s4.anilist.co/file/anilistcdn/character/large/b24482-E6087V4uAVqL.jpg
 Mikoto Misaka|A Certain Magical Index|https://s4.anilist.co/file/anilistcdn/character/large/b13701-aFJLRPGAWAae.png
 Vash the Stampede|Trigun|https://s4.anilist.co/file/anilistcdn/character/large/b162-kfdfqsX7Xjf0.png
-Naofumi Iwatani|The Rising of the Shield Hero|https://s4.anilist.co/file/anilistcdn/character/large/b88817-Aku5CuN6wO2z.png
 Natsu Dragneel|Fairy Tail|https://s4.anilist.co/file/anilistcdn/character/large/b5187-y1OEdRu9sPN2.png
-Nao Tomori|Charlotte|https://s4.anilist.co/file/anilistcdn/character/large/88951-bRm610RrrXp9.jpg
 Rebecca|Cyberpunk: Edgerunners|https://s4.anilist.co/file/anilistcdn/character/large/b284163-tt8smoAXl24x.jpg
+Naofumi Iwatani|The Rising of the Shield Hero|https://s4.anilist.co/file/anilistcdn/character/large/b88817-Aku5CuN6wO2z.png
+Nao Tomori|Charlotte|https://s4.anilist.co/file/anilistcdn/character/large/88951-bRm610RrrXp9.jpg
 Emma|The Promised Neverland|https://s4.anilist.co/file/anilistcdn/character/large/b121725-LQciVJOjnMVh.png
 Tomoe|Kamisama Kiss|https://s4.anilist.co/file/anilistcdn/character/large/b18344-2d8Ao1wHDZ7U.png
-Punpun Onodera||https://s4.anilist.co/file/anilistcdn/character/large/b17706-9OF3wt3wnO6s.png
 Reki Kyan|SK8 the Infinity|https://s4.anilist.co/file/anilistcdn/character/large/b195120-ndTbU0TpVLWw.png
-Takumi Usui|Maid-Sama!|https://s4.anilist.co/file/anilistcdn/character/large/b14523-yFjXVeK6c6IE.png
+Punpun Onodera||https://s4.anilist.co/file/anilistcdn/character/large/b17706-9OF3wt3wnO6s.png
 Madoka Kaname|Puella Magi Madoka Magica|https://s4.anilist.co/file/anilistcdn/character/large/b37832-lzVj5IkUciLd.jpg
-Elaina|Wandering Witch: The Journey of Elaina|https://s4.anilist.co/file/anilistcdn/character/large/b125736-LIaof9PjXvH3.png
+Takumi Usui|Maid-Sama!|https://s4.anilist.co/file/anilistcdn/character/large/b14523-yFjXVeK6c6IE.png
 Ochako Uraraka|My Hero Academia|https://s4.anilist.co/file/anilistcdn/character/large/b89221-gSF2a4gPbG4m.png
+Elaina|Wandering Witch: The Journey of Elaina|https://s4.anilist.co/file/anilistcdn/character/large/b125736-LIaof9PjXvH3.png
 Pain|Naruto|https://s4.anilist.co/file/anilistcdn/character/large/b3180-ITMGBLWNBOgV.png
 Dabi|My Hero Academia Season 2|https://s4.anilist.co/file/anilistcdn/character/large/b126378-RFSljq5koy5U.png
 Koushi Sugawara|HAIKYU!!|https://s4.anilist.co/file/anilistcdn/character/large/b67321-cxP7NdI0JC3H.png
@@ -310,44 +310,44 @@ Kobeni Higashiyama|Chainsaw Man|https://s4.anilist.co/file/anilistcdn/character/
 Rio Futaba|Rascal Does Not Dream of Bunny Girl Senpai|https://s4.anilist.co/file/anilistcdn/character/large/b127633-FcCwWK5sQRhK.png
 Kanao Tsuyuri|Demon Slayer: Kimetsu no Yaiba|https://s4.anilist.co/file/anilistcdn/character/large/b139038-OcOoDUyLEsRn.png
 Kosaki Onodera|Nisekoi|https://s4.anilist.co/file/anilistcdn/character/large/b52723-YbLFn4JmoAVQ.png
-Shirou Emiya|Fate/stay night: Unlimited Blade Works|https://s4.anilist.co/file/anilistcdn/character/large/b496-GI0waavDjyk3.png
 Yotsuba Nakano|The Quintessential Quintuplets|https://s4.anilist.co/file/anilistcdn/character/large/b126374-Aal36iSQ5nKz.png
-Gen Asagiri|Dr. STONE|https://s4.anilist.co/file/anilistcdn/character/large/b127445-oUCyS7Tl8l5D.png
+Shirou Emiya|Fate/stay night: Unlimited Blade Works|https://s4.anilist.co/file/anilistcdn/character/large/b496-GI0waavDjyk3.png
 Kumiko Oumae|Sound! Euphonium|https://s4.anilist.co/file/anilistcdn/character/large/b88708-ZiVPl8LjIjaK.jpg
-Shinoa Hiiragi|Seraph of the End: Vampire Reign|https://s4.anilist.co/file/anilistcdn/character/large/b83017-XXdnbunnBdTd.png
+Gen Asagiri|Dr. STONE|https://s4.anilist.co/file/anilistcdn/character/large/b127445-oUCyS7Tl8l5D.png
 Tohru|Miss Kobayashi's Dragon Maid|https://s4.anilist.co/file/anilistcdn/character/large/b120970-knjWLdlQIs1y.jpg
+Shinoa Hiiragi|Seraph of the End: Vampire Reign|https://s4.anilist.co/file/anilistcdn/character/large/b83017-XXdnbunnBdTd.png
 Muichirou Tokitou|Demon Slayer: Kimetsu no Yaiba|https://s4.anilist.co/file/anilistcdn/character/large/b136069-6PLglx4tETUX.png
 Brook|ONE PIECE|https://s4.anilist.co/file/anilistcdn/character/large/b5627-av8oD3zhKvDl.png
-Hayase Nagatoro|DON'T TOY WITH ME, MISS NAGATORO|https://s4.anilist.co/file/anilistcdn/character/large/b124696-du2Kszxelh1S.png
 Arthur Boyle|Fire Force|https://s4.anilist.co/file/anilistcdn/character/large/n130715-IYNBAHBQa14y.png
+Hayase Nagatoro|DON'T TOY WITH ME, MISS NAGATORO|https://s4.anilist.co/file/anilistcdn/character/large/b124696-du2Kszxelh1S.png
 Noriaki Kakyouin|JoJo's Bizarre Adventure: Stardust Crusaders|https://s4.anilist.co/file/anilistcdn/character/large/8945-gyPfrVpCb5CF.jpg
 Ryuunosuke Akutagawa|Bungo Stray Dogs|https://s4.anilist.co/file/anilistcdn/character/large/b89199-h8tHKG8vKPNZ.png
-Mugen|Samurai Champloo|https://s4.anilist.co/file/anilistcdn/character/large/b390-30DZg8NvIrVk.png
 Noelle Silva|Black Clover|https://s4.anilist.co/file/anilistcdn/character/large/b123283-7nJHtKha0LSm.png
+Mugen|Samurai Champloo|https://s4.anilist.co/file/anilistcdn/character/large/b390-30DZg8NvIrVk.png
 Maka Albarn|Soul Eater|https://s4.anilist.co/file/anilistcdn/character/large/b8439-5TIyWlfClnMs.png
 Rin Shima|Laid-Back Camp|https://s4.anilist.co/file/anilistcdn/character/large/b124586-9lGoHg1zZkFr.png
 Nana Komatsu|NANA|https://s4.anilist.co/file/anilistcdn/character/large/b701-gNKbnxT6dbrf.png
 Nadeko Sengoku|Bakemonogatari|https://s4.anilist.co/file/anilistcdn/character/large/b22050-RUw3vyGYdr9W.jpg
 Archer|Fate/stay night: Unlimited Blade Works|https://s4.anilist.co/file/anilistcdn/character/large/b2087-l5WP4W4vmfJJ.png
 Langa Hasegawa|SK8 the Infinity|https://s4.anilist.co/file/anilistcdn/character/large/b195116-C2Y5jRPiTSng.png
-Mikaela Hyakuya|Seraph of the End: Vampire Reign|https://s4.anilist.co/file/anilistcdn/character/large/b87287-cBUVUJNbvfvT.png
 Jinshi|The Apothecary Diaries|https://s4.anilist.co/file/anilistcdn/character/large/b127278-0qCQciTkPOMS.jpg
+Mikaela Hyakuya|Seraph of the End: Vampire Reign|https://s4.anilist.co/file/anilistcdn/character/large/b87287-cBUVUJNbvfvT.png
 Madara Uchiha|Naruto: Shippuden|https://s4.anilist.co/file/anilistcdn/character/large/b53901-HnRKSoHMG5Vg.png
 Annie Leonhart|Attack on Titan|https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg
-Kousei Arima|Your lie in April|https://s4.anilist.co/file/anilistcdn/character/large/b69407-eyIvpsFPeARS.png
-Aguero Agnis Khun|Tower of God|https://s4.anilist.co/file/anilistcdn/character/large/b84781-sNnhOZ1SZ66f.png
 Akira Fudou|Devilman Crybaby|https://s4.anilist.co/file/anilistcdn/character/large/b2456-rTjIXMLPHTu2.jpg
+Aguero Agnis Khun|Tower of God|https://s4.anilist.co/file/anilistcdn/character/large/b84781-sNnhOZ1SZ66f.png
+Kousei Arima|Your lie in April|https://s4.anilist.co/file/anilistcdn/character/large/b69407-eyIvpsFPeARS.png
 Dok-Ja Kim|Omniscient Reader|https://s4.anilist.co/file/anilistcdn/character/large/b180887-s9sJWFuO18J8.png
-Yatora Yaguchi|Blue Period|https://s4.anilist.co/file/anilistcdn/character/large/b144674-Y2Y6BlAPu22v.png
 Haruhi Fujioka|Ouran High School Host Club|https://s4.anilist.co/file/anilistcdn/character/large/b18-4mPQwygwffNJ.jpg
 Beatrice|Re:ZERO -Starting Life in Another World-|https://s4.anilist.co/file/anilistcdn/character/large/b90181-wRPm0OEaucmw.png
+Yatora Yaguchi|Blue Period|https://s4.anilist.co/file/anilistcdn/character/large/b144674-Y2Y6BlAPu22v.png
 Hancock Boa|ONE PIECE|https://s4.anilist.co/file/anilistcdn/character/large/b16342-kVOF6V5Q94go.png
-Shino Asada|Sword Art Online II|https://s4.anilist.co/file/anilistcdn/character/large/b55147-1fCU8lONEuZQ.png
 Tamaki Suou|Ouran High School Host Club|https://s4.anilist.co/file/anilistcdn/character/large/b19-7Ot7WSWZ7LKF.png
+Shino Asada|Sword Art Online II|https://s4.anilist.co/file/anilistcdn/character/large/b55147-1fCU8lONEuZQ.png
 Mayoi Hachikuji|Bakemonogatari|https://s4.anilist.co/file/anilistcdn/character/large/b22052-beyfl4AyMGhn.png
 Jean-Pierre Polnareff|JoJo's Bizarre Adventure: Stardust Crusaders|https://s4.anilist.co/file/anilistcdn/character/large/b4368-1KToX8uSi1U1.png
-Himmel|Frieren: Beyond Journey’s End|https://s4.anilist.co/file/anilistcdn/character/large/b184311-wQFySqYXEqf1.png
 Tomoya Okazaki|Clannad|https://s4.anilist.co/file/anilistcdn/character/large/b4606-61r9h3WUrkA9.png
+Himmel|Frieren: Beyond Journey’s End|https://s4.anilist.co/file/anilistcdn/character/large/b184311-wQFySqYXEqf1.png
 Ken Takakura|DAN DA DAN|https://s4.anilist.co/file/anilistcdn/character/large/b222593-qBqUvpodooAI.png
 Tenshi no Akuma|Chainsaw Man|https://s4.anilist.co/file/anilistcdn/character/large/b152231-xNV2YsTRzEcS.png
 William Moriarty|Moriarty the Patriot|https://s4.anilist.co/file/anilistcdn/character/large/b151486-rAFZZZm0Byu0.png
@@ -355,15 +355,15 @@ Hae-In Cha|Solo Leveling|https://s4.anilist.co/file/anilistcdn/character/large/b
 Hanamichi Sakuragi|Slam Dunk|https://s4.anilist.co/file/anilistcdn/character/large/b310-3GLKM2I3EiRf.png
 Sawako Kuronuma|Kimi ni Todoke: From Me to You|https://s4.anilist.co/file/anilistcdn/character/large/b6977-rCtlFRoYgE07.png
 Yuki Souma|Fruits Basket (2019)|https://s4.anilist.co/file/anilistcdn/character/large/b208-5TmAqqh82wNe.png
-Sora|No Game, No Life|https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png
 Sylphiette|Mushoku Tensei: Jobless Reincarnation|https://s4.anilist.co/file/anilistcdn/character/large/b88346-h8kCL93AXj4n.png
-Kyouko Kirigiri|Danganronpa: The Animation|https://s4.anilist.co/file/anilistcdn/character/large/b63845-43rWjycWhYFF.png
+Sora|No Game, No Life|https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png
 Ulquiorra Cifer|Bleach|https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png
-Mitsuha Miyamizu|Your Name.|https://s4.anilist.co/file/anilistcdn/character/large/b121514-MGI7JRluscpz.png
 Casca|Berserk|https://s4.anilist.co/file/anilistcdn/character/large/b423-AmVFCaJJOBsc.png
+Mitsuha Miyamizu|Your Name.|https://s4.anilist.co/file/anilistcdn/character/large/b121514-MGI7JRluscpz.png
+Kyouko Kirigiri|Danganronpa: The Animation|https://s4.anilist.co/file/anilistcdn/character/large/b63845-43rWjycWhYFF.png
+Lucy Heartfilia|Fairy Tail|https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png
 Eru Chitanda|Hyouka|https://s4.anilist.co/file/anilistcdn/character/large/b55133-S7lRrP0gKXpX.png
 Meliodas|The Seven Deadly Sins|https://s4.anilist.co/file/anilistcdn/character/large/b72921-XDHNd1wflN6P.png
-Lucy Heartfilia|Fairy Tail|https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png
 Guido Mista|JoJo's Bizarre Adventure: Golden Wind|https://s4.anilist.co/file/anilistcdn/character/large/b13084-DMCv7SP1uRBq.png
 Feitan Portor|Hunter x Hunter (2011)|https://s4.anilist.co/file/anilistcdn/character/large/3195.jpg
 Tsukasa Yuzaki|TONIKAWA: Over The Moon For You|https://s4.anilist.co/file/anilistcdn/character/large/b131106-ZJOpYOpurcYS.png
@@ -382,45 +382,45 @@ Mako Mankanshoku|Kill la Kill|https://s4.anilist.co/file/anilistcdn/character/la
 Doflamingo Donquixote|ONE PIECE|https://s4.anilist.co/file/anilistcdn/character/large/b2754-B4gGSlNYgsyh.jpg
 Grimmjow Jaegerjaquez|Bleach|https://s4.anilist.co/file/anilistcdn/character/large/b1080-JUNo2Or0UGZg.jpg
 Marcille Donato|Delicious in Dungeon|https://s4.anilist.co/file/anilistcdn/character/large/b127292-MAWgxbS0Cbrs.png
-Mary Saotome|Kakegurui|https://s4.anilist.co/file/anilistcdn/character/large/b122687-jl1wk9rjO57e.png
 Kotarou Katsura|Gintama|https://s4.anilist.co/file/anilistcdn/character/large/b1533-tSqUrj2DOK5p.png
-Yuuichi Katagiri|Tomodachi Game|https://s4.anilist.co/file/anilistcdn/character/large/b122064-p5x9pgsdjj4W.jpg
+Mary Saotome|Kakegurui|https://s4.anilist.co/file/anilistcdn/character/large/b122687-jl1wk9rjO57e.png
 Ram|Re:ZERO -Starting Life in Another World-|https://s4.anilist.co/file/anilistcdn/character/large/b88576-NWkotUiJ3mK3.png
 Azusa Nakano|K-ON!|https://s4.anilist.co/file/anilistcdn/character/large/b21173-0RB5dOJdGt9y.png
+Yuuichi Katagiri|Tomodachi Game|https://s4.anilist.co/file/anilistcdn/character/large/b122064-p5x9pgsdjj4W.jpg
 Hirotaka Nifuji|Wotakoi: Love is Hard for Otaku|https://s4.anilist.co/file/anilistcdn/character/large/b122189-ai5CYyRv1CAH.png
 Akaza|Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train|https://s4.anilist.co/file/anilistcdn/character/large/b141694-0COi0GVXPuEn.png
 Tsuyu Asui|My Hero Academia|https://s4.anilist.co/file/anilistcdn/character/large/b89223-5762vburxnlz.png
 Bojji|Ranking of Kings|https://s4.anilist.co/file/anilistcdn/character/large/b209532-s7ciwKqKrIw7.png
+Ikuyo Kita|BOCCHI THE ROCK!|https://s4.anilist.co/file/anilistcdn/character/large/b266041-1HKgjJGP2MmM.png
 Winry Rockbell|Fullmetal Alchemist: Brotherhood|https://s4.anilist.co/file/anilistcdn/character/large/63-xloedtYxiJ2E.jpg
 Izaya Orihara|Durarara!!|https://s4.anilist.co/file/anilistcdn/character/large/b24596-IKSguezbPH9D.png
-Ikuyo Kita|BOCCHI THE ROCK!|https://s4.anilist.co/file/anilistcdn/character/large/b266041-1HKgjJGP2MmM.png
-Riza Hawkeye|Fullmetal Alchemist: Brotherhood|https://s4.anilist.co/file/anilistcdn/character/large/b70-k4bCgDspyOdI.png
 Daiki Aomine|Kuroko's Basketball|https://s4.anilist.co/file/anilistcdn/character/large/b36820-bW2c6TbIqgKO.jpg
-Keigo Takami|My Hero Academia Season 4|https://s4.anilist.co/file/anilistcdn/character/large/b128299-eMEsWazNXE56.png
 Takina Inoue|Lycoris Recoil|https://s4.anilist.co/file/anilistcdn/character/large/b260328-GVvi4r6RKivm.png
-Newgate Edward|ONE PIECE|https://s4.anilist.co/file/anilistcdn/character/large/b2751-NnzW0N2vCTjX.jpg
+Riza Hawkeye|Fullmetal Alchemist: Brotherhood|https://s4.anilist.co/file/anilistcdn/character/large/b70-k4bCgDspyOdI.png
 Isaac Foster|Angels of Death|https://s4.anilist.co/file/anilistcdn/character/large/b123328-NZApzipm9Qwy.png
-Shinya Kougami|PSYCHO-PASS|https://s4.anilist.co/file/anilistcdn/character/large/b68315-f9RBjyJCoj95.jpg
+Keigo Takami|My Hero Academia Season 4|https://s4.anilist.co/file/anilistcdn/character/large/b128299-eMEsWazNXE56.png
+Newgate Edward|ONE PIECE|https://s4.anilist.co/file/anilistcdn/character/large/b2751-NnzW0N2vCTjX.jpg
 Ryuunosuke Tanaka|HAIKYU!!|https://s4.anilist.co/file/anilistcdn/character/large/b67325-yPkbZJkofp5w.jpg
+Shinya Kougami|PSYCHO-PASS|https://s4.anilist.co/file/anilistcdn/character/large/b68315-f9RBjyJCoj95.jpg
 Tsumugi Kotobuki|K-ON!|https://s4.anilist.co/file/anilistcdn/character/large/b19568-pF5UBfB6U8G2.png
 Joe Yabuki|Tomorrow's Joe|https://s4.anilist.co/file/anilistcdn/character/large/b11804-iGb4oJ99VCcz.jpg
-Sinbad|Magi: The Labyrinth of Magic|https://s4.anilist.co/file/anilistcdn/character/large/b42528-WS92Fmtwx7x0.png
 Ritsuka Uenoyama|given|https://s4.anilist.co/file/anilistcdn/character/large/b136843-z6IjhOi636WT.png
-Naoka Ueno|A Silent Voice|https://s4.anilist.co/file/anilistcdn/character/large/124026-KcQmX7heg7im.jpg
+Sinbad|Magi: The Labyrinth of Magic|https://s4.anilist.co/file/anilistcdn/character/large/b42528-WS92Fmtwx7x0.png
 Franky|ONE PIECE|https://s4.anilist.co/file/anilistcdn/character/large/n64-ChX6ZzHHjXqA.png
-Mirio Togata|My Hero Academia Season 3|https://s4.anilist.co/file/anilistcdn/character/large/b123527-rz0OotcLY0E4.png
+Naoka Ueno|A Silent Voice|https://s4.anilist.co/file/anilistcdn/character/large/124026-KcQmX7heg7im.jpg
 Haruhi Suzumiya|The Melancholy of Haruhi Suzumiya|https://s4.anilist.co/file/anilistcdn/character/large/b251-8DTaCNkSvBQ8.png
 Kanade Tachibana|Angel Beats!|https://s4.anilist.co/file/anilistcdn/character/large/b22369-zC7OgGbfO7b6.jpg
+Mirio Toogata|My Hero Academia Season 3|https://s4.anilist.co/file/anilistcdn/character/large/b123527-rz0OotcLY0E4.png
 Nagito Komaeda|Danganronpa 3: The End of Hope’s Peak High School - Despair Arc|https://s4.anilist.co/file/anilistcdn/character/large/b73227-AY45waaQAos0.png
 Rui Tachibana|Domestic Girlfriend|https://s4.anilist.co/file/anilistcdn/character/large/b127596-VJjQQk2uWrgM.png
 Yuusuke Urameshi|Yu Yu Hakusho: Ghostfiles|https://s4.anilist.co/file/anilistcdn/character/large/b729-V6GlADOEZv3x.png
-Suruga Kanbaru|Bakemonogatari|https://s4.anilist.co/file/anilistcdn/character/large/22054-n6Jsvp80bUhD.jpg
 Chisa Kotegawa|Grand Blue Dreaming|https://s4.anilist.co/file/anilistcdn/character/large/b123181-t0pV6LtaDUf6.png
+Suruga Kanbaru|Bakemonogatari|https://s4.anilist.co/file/anilistcdn/character/large/22054-n6Jsvp80bUhD.jpg
 Escanor|The Seven Deadly Sins: Revival of the Commandments|https://s4.anilist.co/file/anilistcdn/character/large/b90202-1H7FIX2hDmYd.png
 Fushi|To Your Eternity|https://s4.anilist.co/file/anilistcdn/character/large/b136548-FjWExC5ScBqW.jpg
+Nene Yashiro|Toilet-bound Hanako-kun|https://s4.anilist.co/file/anilistcdn/character/large/b128652-2LLhX7bBtwyC.png
 Kyouka Jirou|My Hero Academia|https://s4.anilist.co/file/anilistcdn/character/large/b89897-5vU7N3ayiKRr.png
 Trunks|Dragon Ball Z|https://s4.anilist.co/file/anilistcdn/character/large/b2707-YKWmn4q87oF8.png
-Nene Yashiro|Toilet-bound Hanako-kun|https://s4.anilist.co/file/anilistcdn/character/large/b128652-2LLhX7bBtwyC.png
 Ruby Hoshino|OSHI NO KO|https://s4.anilist.co/file/anilistcdn/character/large/b183884-iyo3BmTuhJ0l.jpg
 Tetsuya Kuroko|Assassination Classroom Second Season|https://s4.anilist.co/file/anilistcdn/character/large/b18769-1SOeKdgkjBef.png
 Ippo Makunouchi|Hajime no Ippo: The Fighting!|https://s4.anilist.co/file/anilistcdn/character/large/b15-AAj73hDX9bor.jpg
@@ -428,38 +428,38 @@ Victor Nikiforov|Yuri!!! on ICE|https://s4.anilist.co/file/anilistcdn/character/
 Decim|Death Parade|https://s4.anilist.co/file/anilistcdn/character/large/b81853-CY99xwoziDG4.png
 Soul Eater Evans|Soul Eater|https://s4.anilist.co/file/anilistcdn/character/large/b8456-GtNbISpXhkvd.png
 Yuri Nakamura|Angel Beats!|https://s4.anilist.co/file/anilistcdn/character/large/b22370-pNQxFEv1K7lS.jpg
-Maki Oze|Fire Force|https://s4.anilist.co/file/anilistcdn/character/large/b130713-TgLx8rgtGpXV.png
 Orihime Inoue|Bleach|https://s4.anilist.co/file/anilistcdn/character/large/b7-JdR4betokDjR.jpg
+Maki Oze|Fire Force|https://s4.anilist.co/file/anilistcdn/character/large/b130713-TgLx8rgtGpXV.png
 Gohan Son|Dragon Ball Z|https://s4.anilist.co/file/anilistcdn/character/large/b2093-kdFZhqcNSsqW.png
 Crona|Soul Eater|https://s4.anilist.co/file/anilistcdn/character/large/b11919-a7TkrWsP3H1Z.png
 Shinichi Izumi|Parasyte -the maxim-|https://s4.anilist.co/file/anilistcdn/character/large/b12323-NAoqDYOn2RSo.png
 Tamaki Amajiki|My Hero Academia Season 3|https://s4.anilist.co/file/anilistcdn/character/large/b125934-HZkorJEHedRy.png
 Kallen Stadtfeld|Code Geass: Lelouch of the Rebellion|https://s4.anilist.co/file/anilistcdn/character/large/b558-8tSMZ4a0LWrn.jpg
 Ryou Asuka|Devilman Crybaby|https://s4.anilist.co/file/anilistcdn/character/large/b4092-63yxC7cCrWke.png
-Milim Nava|That Time I Got Reincarnated as a Slime|https://s4.anilist.co/file/anilistcdn/character/large/b128036-lW0dxNwerqw4.png
-Thorkell|Vinland Saga|https://s4.anilist.co/file/anilistcdn/character/large/b17440-XvYe5JY862ZT.png
 Xiaoshi Cheng|Link Click|https://s4.anilist.co/file/anilistcdn/character/large/b218266-ypsehWLIcfER.png
-Chitoge Kirisaki|Nisekoi|https://s4.anilist.co/file/anilistcdn/character/large/b48391-SuJot8cVKjHj.png
-Krista Lenz|Attack on Titan|https://s4.anilist.co/file/anilistcdn/character/large/b62481-ZZDa7vn17lMU.png
+Thorkell|Vinland Saga|https://s4.anilist.co/file/anilistcdn/character/large/b17440-XvYe5JY862ZT.png
+Milim Nava|That Time I Got Reincarnated as a Slime|https://s4.anilist.co/file/anilistcdn/character/large/b128036-lW0dxNwerqw4.png
 Ritsu Tainaka|K-ON!|https://s4.anilist.co/file/anilistcdn/character/large/b19567-ztMNJBxTNqmZ.png
+Krista Lenz|Attack on Titan|https://s4.anilist.co/file/anilistcdn/character/large/b62481-ZZDa7vn17lMU.png
+Chitoge Kirisaki|Nisekoi|https://s4.anilist.co/file/anilistcdn/character/large/b48391-SuJot8cVKjHj.png
 Alisa Kujou|Alya Sometimes Hides Her Feelings in Russian|https://s4.anilist.co/file/anilistcdn/character/large/b217334-buImnwO26SgS.jpg
 Miku Hatsune|Zoku Sayonara, Zetsubou-Sensei|https://s4.anilist.co/file/anilistcdn/character/large/b7156-DUwViOmpWw2B.jpg
-Noé Archiviste|The Case Study of Vanitas|https://s4.anilist.co/file/anilistcdn/character/large/b89835-xnAJMex6Uq0U.png
 Toushirou Hitsugaya|Bleach|https://s4.anilist.co/file/anilistcdn/character/large/b245-buy3Cfn6IFSB.jpg
+Noé Archiviste|The Case Study of Vanitas|https://s4.anilist.co/file/anilistcdn/character/large/b89835-xnAJMex6Uq0U.png
 Ciel Phantomhive|Black Butler|https://s4.anilist.co/file/anilistcdn/character/large/b12531-joBTjTP3fonc.png
 Miyako Shikimori|Shikimori's Not Just a Cutie|https://s4.anilist.co/file/anilistcdn/character/large/b155702-S8irhsg4QTPf.png
 Shizuo Heiwajima|Durarara!!|https://s4.anilist.co/file/anilistcdn/character/large/b24595-GIy3ql42WQfY.png
 Motoko Kusanagi|Ghost in the Shell|https://s4.anilist.co/file/anilistcdn/character/large/b1795-vKakY5aXVyCl.jpg
-Ai Ooto|WONDER EGG PRIORITY|https://s4.anilist.co/file/anilistcdn/character/large/b199892-IUa7rBAT4j9H.png
 Ling Yao|Fullmetal Alchemist: Brotherhood|https://s4.anilist.co/file/anilistcdn/character/large/b3293-2GiFTmLQnBw8.jpg
+Ai Ooto|WONDER EGG PRIORITY|https://s4.anilist.co/file/anilistcdn/character/large/b199892-IUa7rBAT4j9H.png
 Sumi Sakurasawa|Rent-a-Girlfriend|https://s4.anilist.co/file/anilistcdn/character/large/b144665-aPda7bPvOoYl.png
 Toushirou Hijikata|Gintama|https://s4.anilist.co/file/anilistcdn/character/large/b2650-zgkj5l8mIOnn.png
 Tamaki Kotatsu|Fire Force|https://s4.anilist.co/file/anilistcdn/character/large/b130751-J8rhd4d3TxF4.png
 Gray Fullbuster|Fairy Tail|https://s4.anilist.co/file/anilistcdn/character/large/b4839-p2SBgjdTxHxk.png
-Kou Mabuchi|Blue Spring Ride|https://s4.anilist.co/file/anilistcdn/character/large/b41026-WkbhSjdpZISG.jpg
 Nagisa Furukawa|Clannad|https://s4.anilist.co/file/anilistcdn/character/large/b4604-YFJiWeuGSIYf.png
-Yotsugi Ononoki|Nisemonogatari|https://s4.anilist.co/file/anilistcdn/character/large/b57499-6cjBq1SlPRpq.png
+Kou Mabuchi|Blue Spring Ride|https://s4.anilist.co/file/anilistcdn/character/large/b41026-WkbhSjdpZISG.jpg
 Qifrey|Witch Hat Atelier|https://s4.anilist.co/file/anilistcdn/character/large/b129841-brgGFuOv1h0n.png
+Yotsugi Ononoki|Nisemonogatari|https://s4.anilist.co/file/anilistcdn/character/large/b57499-6cjBq1SlPRpq.png
 Bell Cranel|Is It Wrong to Try to Pick Up Girls in a Dungeon?|https://s4.anilist.co/file/anilistcdn/character/large/b88860-catfcwlvUYst.jpg
 Ayumu Kasuga|Azumanga Daioh|https://s4.anilist.co/file/anilistcdn/character/large/b183-SKDRguIQJ0Iz.png
 Piccolo|Dragon Ball Z|https://s4.anilist.co/file/anilistcdn/character/large/b914-KuS8AWjqBrqa.jpg
@@ -467,34 +467,34 @@ Rin Matsuoka|Free! -Iwatobi Swim Club-|https://s4.anilist.co/file/anilistcdn/cha
 Satsuki Kiryuuin|Kill la Kill|https://s4.anilist.co/file/anilistcdn/character/large/b83799-oPxSwMA9XAvu.png
 Hatsuharu Souma|Fruits Basket (2019)|https://s4.anilist.co/file/anilistcdn/character/large/b369-NDFi2A2BzqO6.png
 Youko Littner|Gurren Lagann|https://s4.anilist.co/file/anilistcdn/character/large/b2063-7BKqQbrhtDD2.png
-Megumi Katou|Saekano: How to Raise a Boring Girlfriend|https://s4.anilist.co/file/anilistcdn/character/large/b88748-zPL68ZFgFRH8.png
 Atsushi Nakajima|Bungo Stray Dogs|https://s4.anilist.co/file/anilistcdn/character/large/b89197-vB5kP72ruckV.png
 Sakura Yamauchi|I Want to Eat Your Pancreas|https://s4.anilist.co/file/anilistcdn/character/large/b127118-XEvgt4yHSkQv.jpg
+Megumi Katou|Saekano: How to Raise a Boring Girlfriend|https://s4.anilist.co/file/anilistcdn/character/large/b88748-zPL68ZFgFRH8.png
 Iori Kitahara|Grand Blue Dreaming|https://s4.anilist.co/file/anilistcdn/character/large/b123182-tuQ2yf5IEx02.jpg
 Fumikage Tokoyami|My Hero Academia|https://s4.anilist.co/file/anilistcdn/character/large/b89898-yAYDmPQPSOTV.png
-Yuuri Plisetsky|Yuri!!! on ICE|https://s4.anilist.co/file/anilistcdn/character/large/b90224-sSpYZe1avAKW.jpg
 Daisuke Kanbe|The Millionaire Detective - Balance: UNLIMITED|https://s4.anilist.co/file/anilistcdn/character/large/b158386-orMtLSB0aNW8.png
 Yuu Koito|Bloom Into You|https://s4.anilist.co/file/anilistcdn/character/large/b123528-q3SR8wyDPTCe.png
+Yuuri Plisetsky|Yuri!!! on ICE|https://s4.anilist.co/file/anilistcdn/character/large/b90224-sSpYZe1avAKW.jpg
 Mei Misaki|Another|https://s4.anilist.co/file/anilistcdn/character/large/b41402-uMQLbpd8uwKH.png
 Mash Burnedead|MASHLE: MAGIC AND MUSCLES|https://s4.anilist.co/file/anilistcdn/character/large/b158734-k8FAVIyXKdW1.jpg
+Konata Izumi|Lucky☆Star|https://s4.anilist.co/file/anilistcdn/character/large/2169-5xDzQnt3MtQk.png
 Kirei Kotomine|Fate/Zero|https://s4.anilist.co/file/anilistcdn/character/large/b506-qeg0TqitdCMS.png
 Beatrice|Umineko: When They Cry|https://s4.anilist.co/file/anilistcdn/character/large/b10285-oyIek2zBT5Vm.jpg
-Iskandar|Fate/Zero|https://s4.anilist.co/file/anilistcdn/character/large/b16021-w5Jn1eb807vt.png
-Konata Izumi|Lucky☆Star|https://s4.anilist.co/file/anilistcdn/character/large/2169-5xDzQnt3MtQk.png
 Misaki Ayuzawa|Maid-Sama!|https://s4.anilist.co/file/anilistcdn/character/large/b14941-qh15JS5cEQDL.jpg
+Iskandar|Fate/Zero|https://s4.anilist.co/file/anilistcdn/character/large/b16021-w5Jn1eb807vt.png
 Vivy|Vivy -Fluorite Eye's Song-|https://s4.anilist.co/file/anilistcdn/character/large/b209903-ue6AE5qBvMgI.png
+Yuno|Black Clover|https://s4.anilist.co/file/anilistcdn/character/large/b123284-w6kIFYnTclMd.png
 Guang Lu|Link Click|https://s4.anilist.co/file/anilistcdn/character/large/b218267-dl2RO0rxGOAU.png
 Zeke|Attack on Titan Season 2|https://s4.anilist.co/file/anilistcdn/character/large/b125661-FiqFvAtNlL0v.png
-Yuno|Black Clover|https://s4.anilist.co/file/anilistcdn/character/large/b123284-w6kIFYnTclMd.png
 Chiaki Nanami|Danganronpa 3: The End of Hope’s Peak High School - Despair Arc|https://s4.anilist.co/file/anilistcdn/character/large/b73205-XVUjSJd97PbC.jpg
 Shiori Sakurazaka|More than a Married Couple, but Not Lovers.|https://s4.anilist.co/file/anilistcdn/character/large/b273105-BUCVawntAuJF.png
-Goblin Slayer|GOBLIN SLAYER|https://s4.anilist.co/file/anilistcdn/character/large/b126458-wCulCEFEPZSK.png
 Rintarou Tsumugi|The Fragrant Flower Blooms With Dignity|https://s4.anilist.co/file/anilistcdn/character/large/b268677-APMPGH67QqPr.jpg
 Byakuya Kuchiki|Bleach|https://s4.anilist.co/file/anilistcdn/character/large/b907-kgnDKeMtEN5y.png
+Goblin Slayer|GOBLIN SLAYER|https://s4.anilist.co/file/anilistcdn/character/large/b126458-wCulCEFEPZSK.png
 Wakana Gojou|My Dress-Up Darling|https://s4.anilist.co/file/anilistcdn/character/large/b133678-IitCgjDxQGgu.png
 Edward Wong Hau Pepelu Tivrusky IV|Cowboy Bebop|https://s4.anilist.co/file/anilistcdn/character/large/b16-80wd87nl1Rue.png
-Alice Zuberg|Sword Art Online: Alicization|https://s4.anilist.co/file/anilistcdn/character/large/b75450-vDO1lQup1pe7.jpg
 Momo Yaoyorozu|My Hero Academia|https://s4.anilist.co/file/anilistcdn/character/large/b89241-Q8KzAfX4Qe2y.png
+Alice Zuberg|Sword Art Online: Alicization|https://s4.anilist.co/file/anilistcdn/character/large/b75450-vDO1lQup1pe7.jpg
 Kaiji Itou|Kaiji - Ultimate Survivor|https://s4.anilist.co/file/anilistcdn/character/large/b5578-FqFWIjqfMbBj.png
 Mahiru Shiina|The Angel Next Door Spoils Me Rotten|https://s4.anilist.co/file/anilistcdn/character/large/b195602-Cc0vrUDl7r15.png
 Kaede Azusagawa|Rascal Does Not Dream of Bunny Girl Senpai|https://s4.anilist.co/file/anilistcdn/character/large/b127613-LBtFkMJfUWpg.png
